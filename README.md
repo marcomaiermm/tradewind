@@ -5,7 +5,7 @@
 # Tradewind
 
 **A native Linux client for TradeSkillMaster (TSM).**<br>
-Price sync, addon updates, backups, accounting exports and an offline auction house browser for World of Warcraft. No Wine, no Electron.
+Price sync, addon updates, backups, accounting exports and an offline auction house browser. No Wine, no Electron.
 
 [![CI](https://github.com/marcomaiermm/tradewind/actions/workflows/ci.yml/badge.svg)](https://github.com/marcomaiermm/tradewind/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/marcomaiermm/tradewind?sort=semver&logo=github)](https://github.com/marcomaiermm/tradewind/releases/latest)
